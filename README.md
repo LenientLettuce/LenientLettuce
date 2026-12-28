@@ -18,7 +18,7 @@ In [one experiment](https://github.com/LenientLettuce/SolarFilamentComp/blob/mai
 
 ### [Laplace Sim](https://github.com/LenientLettuce/LapLacesDemon)
 
-If society determined you to be a criminal because of your circumstances, before you committed any crime, is it fair to prosecute you? This is part of my broader essay on determinism seen through the lens of Laplace's Demon
+If society determined you to be a criminal because of your circumstances, before you committed any crime, is it fair to prosecute you? This is part of my broader essay on determinism seen through the lens of Laplace's Demon which you can [read here](https://nightlynukes.substack.com/p/creating-god?r=614z3d&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true)
 
 You can set up a city and watch it evolve in 3D. Behind the React and TypeScript interface, a Python model explores how socioeconomic conditions relate to crime in the simulated city.
 
