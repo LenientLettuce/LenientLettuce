@@ -1,6 +1,6 @@
-# Hi, I’m Mustafa Hussain
+# Hi, I’m Lenient Lettuce
 
-I’m a final year computer science student at Habib University. I love building machine learning systems, and have a soft spot for theoretical computer science.
+I’m a final year computer science student. I love building machine learning systems, and have a soft spot for theoretical computer science.
 
 Once something works, my favorite question is “Where does it break?” A model can trace a solar filament beautifully and still mistake two filaments for one. A faster algorithm can save time, but how much accuracy does it cost? I like digging into those questions with experiments and a bit of math.
 
